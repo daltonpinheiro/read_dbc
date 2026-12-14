@@ -1,0 +1,19 @@
+# build
+build/
+dist/
+*.egg-info/
+
+# compilados (específicos de máquina — não versionar)
+*.so
+*.dylib
+*.dll
+*.o
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
