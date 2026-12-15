@@ -22,7 +22,7 @@ Requer **Python 3.9+** e um **compilador C** (`gcc`/`clang`), além de `numpy`/`
 
 ```bash
 # direto do GitHub
-pip install "git+https://github.com/SEU_USUARIO/read_dbc.git"
+pip install "git+https://github.com/daltonpinheiro/read_dbc.git"
 
 # ou clonando e instalando
 git clone https://github.com/SEU_USUARIO/read_dbc.git
